@@ -26,7 +26,7 @@ Map/Reduce
 Reglas principales:
 
 - Tipos de transacción: **factura de proveedor** y **pago a proveedor**. Tipo y fechas son obligatorios.
-- La subsidiaria se elige en la pantalla; por defecto es la del empleado. Como el Suitelet corre como Administrator, **quien tenga acceso a la pantalla puede actualizar cualquier subsidiaria**: el control está en la audiencia del Suitelet.
+- La subsidiaria se elige en la pantalla; por defecto es la del empleado. El Suitelet está abierto a **todos los roles** y corre como Administrator, así que cualquier usuario puede actualizar transacciones de cualquier subsidiaria. Es intencional (decisión del 22 dic 2026).
 - **No disponibles**: periodo cerrado, bloqueado por completo o bloqueado para CxP. No se pueden guardar ni como Administrador.
 - Máximo **500** resultados por búsqueda; si hay más, se pide afinar los filtros.
 - Una transacción que ya está en una solicitud en curso no vuelve a aparecer hasta que esta termine.
@@ -63,7 +63,7 @@ docs/
 |---|---|---|
 | Remitente del correo | Parámetro `custscript_gpv_upd_email_author` del MR | Empleado sin acceso (15029 por defecto). Si está vacío, no se manda correo. |
 | Solicitud a procesar | Parámetro `custscript_gpv_upd_request_id` del MR | Lo pasa el Suitelet en cada ejecución; en el despliegue queda vacío. |
-| Quién puede usarlo | Audiencia del deployment del Suitelet | Solo los roles que deban actualizar transacciones de cualquier subsidiaria. |
+| Quién puede usarlo | Audiencia del deployment del Suitelet | Todos los roles y empleados (`allroles` y `allemployees` en T), a propósito. |
 
 Para reintentar una solicitud que quedó en "No se pudo iniciar", ejecutar el MR a mano con su ID en el parámetro de la solicitud: procesa solo las líneas Pendientes.
 
