@@ -1,0 +1,84 @@
+<customrecordtype scriptid="customrecord_gpv_upd_request_line">
+  <accesstype>CUSTRECORDENTRYPERM</accesstype>
+  <allowattachments>F</allowattachments>
+  <allowinlinedeleting>F</allowinlinedeleting>
+  <allowinlineediting>T</allowinlineediting>
+  <allowquicksearch>T</allowquicksearch>
+  <allowuiaccess>T</allowuiaccess>
+  <description>Una transacción dentro de una solicitud de actualización y su resultado.</description>
+  <enabledle>T</enabledle>
+  <enablekeywords>F</enablekeywords>
+  <enablemailmerge>F</enablemailmerge>
+  <enablenumbering>F</enablenumbering>
+  <enableoptimisticlocking>T</enableoptimisticlocking>
+  <enablesystemnotes>T</enablesystemnotes>
+  <hierarchical>F</hierarchical>
+  <includename>F</includename>
+  <isinactive>F</isinactive>
+  <isordered>F</isordered>
+  <recordname>GPV - Línea de solicitud</recordname>
+  <showcreationdate>T</showcreationdate>
+  <showcreationdateonlist>T</showcreationdateonlist>
+  <showid>T</showid>
+  <showlastmodified>T</showlastmodified>
+  <showlastmodifiedonlist>F</showlastmodifiedonlist>
+  <shownotes>T</shownotes>
+  <showowner>T</showowner>
+  <customrecordcustomfields>
+    <customrecordcustomfield scriptid="custrecord_gpv_ul_request">
+      <accesslevel>2</accesslevel>
+      <description>Solicitud a la que pertenece la línea.</description>
+      <displaytype>NORMAL</displaytype>
+      <fieldtype>SELECT</fieldtype>
+      <help>Solicitud a la que pertenece la línea.</help>
+      <isparent>T</isparent>
+      <ismandatory>T</ismandatory>
+      <label>Solicitud</label>
+      <searchlevel>2</searchlevel>
+      <selectrecordtype>[scriptid=customrecord_gpv_upd_request]</selectrecordtype>
+      <showinlist>T</showinlist>
+      <storevalue>T</storevalue>
+    </customrecordcustomfield>
+    <customrecordcustomfield scriptid="custrecord_gpv_ul_transaction">
+      <accesslevel>2</accesslevel>
+      <description>Transacción que se abre y guarda.</description>
+      <displaytype>NORMAL</displaytype>
+      <fieldtype>SELECT</fieldtype>
+      <help>Transacción que se abre y guarda.</help>
+      <isparent>F</isparent>
+      <ismandatory>T</ismandatory>
+      <label>Transacción</label>
+      <searchlevel>2</searchlevel>
+      <selectrecordtype>-30</selectrecordtype>
+      <showinlist>T</showinlist>
+      <storevalue>T</storevalue>
+    </customrecordcustomfield>
+    <customrecordcustomfield scriptid="custrecord_gpv_ul_status">
+      <accesslevel>2</accesslevel>
+      <description>Pendiente, Actualizada o Error. Lo actualiza la app.</description>
+      <displaytype>NORMAL</displaytype>
+      <fieldtype>SELECT</fieldtype>
+      <help>Pendiente, Actualizada o Error. Lo actualiza la app.</help>
+      <isparent>F</isparent>
+      <ismandatory>T</ismandatory>
+      <label>Estado</label>
+      <searchlevel>2</searchlevel>
+      <selectrecordtype>[scriptid=customlist_gpv_ul_status]</selectrecordtype>
+      <showinlist>T</showinlist>
+      <storevalue>T</storevalue>
+    </customrecordcustomfield>
+    <customrecordcustomfield scriptid="custrecord_gpv_ul_error">
+      <accesslevel>2</accesslevel>
+      <description>Nombre y mensaje del error al actualizar.</description>
+      <displaytype>NORMAL</displaytype>
+      <fieldtype>TEXTAREA</fieldtype>
+      <help>Nombre y mensaje del error al actualizar.</help>
+      <isparent>F</isparent>
+      <ismandatory>F</ismandatory>
+      <label>Error</label>
+      <searchlevel>2</searchlevel>
+      <showinlist>T</showinlist>
+      <storevalue>T</storevalue>
+    </customrecordcustomfield>
+  </customrecordcustomfields>
+</customrecordtype>

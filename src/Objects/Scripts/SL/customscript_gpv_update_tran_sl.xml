@@ -1,0 +1,25 @@
+<suitelet scriptid="customscript_gpv_update_tran_sl">
+  <description>Pantalla para elegir transacciones de la subsidiaria del usuario y mandarlas a abrir y guardar con el Map/Reduce.</description>
+  <isinactive>F</isinactive>
+  <name>GPV - Actualizar transacciones</name>
+  <notifyadmins>F</notifyadmins>
+  <notifyemails></notifyemails>
+  <notifyowner>T</notifyowner>
+  <notifyuser>F</notifyuser>
+  <scriptfile>[/SuiteScripts/SL/gpv_update_tran_sl.js]</scriptfile>
+  <scriptdeployments>
+    <scriptdeployment scriptid="customdeploy_gpv_update_tran_sl">
+      <allemployees>T</allemployees>
+      <allpartners>F</allpartners>
+      <allroles>T</allroles>
+      <audslctrole>ONLINE_FORM_USER</audslctrole>
+      <eventtype></eventtype>
+      <isdeployed>T</isdeployed>
+      <isonline>F</isonline>
+      <loglevel>DEBUG</loglevel>
+      <runasrole>ADMINISTRATOR</runasrole>
+      <status>RELEASED</status>
+      <title>GPV - Actualizar transacciones</title>
+    </scriptdeployment>
+  </scriptdeployments>
+</suitelet>

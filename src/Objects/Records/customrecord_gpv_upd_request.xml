@@ -1,0 +1,149 @@
+<customrecordtype scriptid="customrecord_gpv_upd_request">
+  <accesstype>CUSTRECORDENTRYPERM</accesstype>
+  <allowattachments>F</allowattachments>
+  <allowinlinedeleting>F</allowinlinedeleting>
+  <allowinlineediting>F</allowinlineediting>
+  <allowquicksearch>T</allowquicksearch>
+  <allowuiaccess>T</allowuiaccess>
+  <description>Solicitud de un usuario para abrir y guardar transacciones (plug-in de impuestos). La crea el Suitelet; la procesa el Map/Reduce.</description>
+  <enabledle>T</enabledle>
+  <enablekeywords>F</enablekeywords>
+  <enablemailmerge>F</enablemailmerge>
+  <enablenumbering>F</enablenumbering>
+  <enableoptimisticlocking>T</enableoptimisticlocking>
+  <enablesystemnotes>T</enablesystemnotes>
+  <hierarchical>F</hierarchical>
+  <includename>F</includename>
+  <isinactive>F</isinactive>
+  <isordered>F</isordered>
+  <recordname>GPV - Solicitud de actualización</recordname>
+  <showcreationdate>T</showcreationdate>
+  <showcreationdateonlist>T</showcreationdateonlist>
+  <showid>T</showid>
+  <showlastmodified>T</showlastmodified>
+  <showlastmodifiedonlist>F</showlastmodifiedonlist>
+  <shownotes>T</shownotes>
+  <showowner>T</showowner>
+  <customrecordcustomfields>
+    <customrecordcustomfield scriptid="custrecord_gpv_ur_requester">
+      <accesslevel>2</accesslevel>
+      <description>Empleado que pidió la actualización.</description>
+      <displaytype>NORMAL</displaytype>
+      <fieldtype>SELECT</fieldtype>
+      <help>Empleado que pidió la actualización.</help>
+      <isparent>F</isparent>
+      <ismandatory>T</ismandatory>
+      <label>Solicitante</label>
+      <searchlevel>2</searchlevel>
+      <selectrecordtype>-4</selectrecordtype>
+      <showinlist>T</showinlist>
+      <storevalue>T</storevalue>
+    </customrecordcustomfield>
+    <customrecordcustomfield scriptid="custrecord_gpv_ur_subsidiary">
+      <accesslevel>2</accesslevel>
+      <description>Subsidiaria del empleado al pedir la actualización.</description>
+      <displaytype>NORMAL</displaytype>
+      <fieldtype>SELECT</fieldtype>
+      <help>Subsidiaria del empleado al pedir la actualización.</help>
+      <isparent>F</isparent>
+      <ismandatory>F</ismandatory>
+      <label>Subsidiaria</label>
+      <searchlevel>2</searchlevel>
+      <selectrecordtype>-117</selectrecordtype>
+      <showinlist>T</showinlist>
+      <storevalue>T</storevalue>
+    </customrecordcustomfield>
+    <customrecordcustomfield scriptid="custrecord_gpv_ur_tran_type">
+      <accesslevel>2</accesslevel>
+      <description>Clave del tipo de transacción (VendBill, VendPymt).</description>
+      <displaytype>NORMAL</displaytype>
+      <fieldtype>TEXT</fieldtype>
+      <help>Clave del tipo de transacción (VendBill, VendPymt).</help>
+      <isparent>F</isparent>
+      <ismandatory>F</ismandatory>
+      <label>Tipo de transacción</label>
+      <searchlevel>2</searchlevel>
+      <showinlist>T</showinlist>
+      <storevalue>T</storevalue>
+    </customrecordcustomfield>
+    <customrecordcustomfield scriptid="custrecord_gpv_ur_status">
+      <accesslevel>2</accesslevel>
+      <description>Estado de la solicitud. Lo actualiza la app; no se edita a mano.</description>
+      <displaytype>NORMAL</displaytype>
+      <fieldtype>SELECT</fieldtype>
+      <help>Estado de la solicitud. Lo actualiza la app; no se edita a mano.</help>
+      <isparent>F</isparent>
+      <ismandatory>T</ismandatory>
+      <label>Estado</label>
+      <searchlevel>2</searchlevel>
+      <selectrecordtype>[scriptid=customlist_gpv_ur_status]</selectrecordtype>
+      <showinlist>T</showinlist>
+      <storevalue>T</storevalue>
+    </customrecordcustomfield>
+    <customrecordcustomfield scriptid="custrecord_gpv_ur_task_id">
+      <accesslevel>2</accesslevel>
+      <description>ID de la tarea del Map/Reduce.</description>
+      <displaytype>NORMAL</displaytype>
+      <fieldtype>TEXT</fieldtype>
+      <help>ID de la tarea del Map/Reduce.</help>
+      <isparent>F</isparent>
+      <ismandatory>F</ismandatory>
+      <label>ID de tarea</label>
+      <searchlevel>2</searchlevel>
+      <showinlist>T</showinlist>
+      <storevalue>T</storevalue>
+    </customrecordcustomfield>
+    <customrecordcustomfield scriptid="custrecord_gpv_ur_total">
+      <accesslevel>2</accesslevel>
+      <description>Número de transacciones en la solicitud.</description>
+      <displaytype>NORMAL</displaytype>
+      <fieldtype>INTEGER</fieldtype>
+      <help>Número de transacciones en la solicitud.</help>
+      <isparent>F</isparent>
+      <ismandatory>F</ismandatory>
+      <label>Total</label>
+      <searchlevel>2</searchlevel>
+      <showinlist>T</showinlist>
+      <storevalue>T</storevalue>
+    </customrecordcustomfield>
+    <customrecordcustomfield scriptid="custrecord_gpv_ur_saved">
+      <accesslevel>2</accesslevel>
+      <description>Transacciones actualizadas sin error.</description>
+      <displaytype>NORMAL</displaytype>
+      <fieldtype>INTEGER</fieldtype>
+      <help>Transacciones actualizadas sin error.</help>
+      <isparent>F</isparent>
+      <ismandatory>F</ismandatory>
+      <label>Actualizadas</label>
+      <searchlevel>2</searchlevel>
+      <showinlist>T</showinlist>
+      <storevalue>T</storevalue>
+    </customrecordcustomfield>
+    <customrecordcustomfield scriptid="custrecord_gpv_ur_failed">
+      <accesslevel>2</accesslevel>
+      <description>Transacciones que no se pudieron actualizar.</description>
+      <displaytype>NORMAL</displaytype>
+      <fieldtype>INTEGER</fieldtype>
+      <help>Transacciones que no se pudieron actualizar.</help>
+      <isparent>F</isparent>
+      <ismandatory>F</ismandatory>
+      <label>Con error</label>
+      <searchlevel>2</searchlevel>
+      <showinlist>T</showinlist>
+      <storevalue>T</storevalue>
+    </customrecordcustomfield>
+    <customrecordcustomfield scriptid="custrecord_gpv_ur_filters">
+      <accesslevel>2</accesslevel>
+      <description>Filtros de búsqueda usados al crear la solicitud.</description>
+      <displaytype>NORMAL</displaytype>
+      <fieldtype>TEXTAREA</fieldtype>
+      <help>Filtros de búsqueda usados al crear la solicitud.</help>
+      <isparent>F</isparent>
+      <ismandatory>F</ismandatory>
+      <label>Filtros</label>
+      <searchlevel>2</searchlevel>
+      <showinlist>T</showinlist>
+      <storevalue>T</storevalue>
+    </customrecordcustomfield>
+  </customrecordcustomfields>
+</customrecordtype>

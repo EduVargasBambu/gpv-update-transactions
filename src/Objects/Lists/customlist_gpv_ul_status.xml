@@ -1,0 +1,21 @@
+<customlist scriptid="customlist_gpv_ul_status">
+  <description>Resultado de abrir y guardar una transacción de la solicitud.</description>
+  <isinactive>F</isinactive>
+  <ismatrixoption>F</ismatrixoption>
+  <isordered>T</isordered>
+  <name>GPV - Estado línea solicitud</name>
+  <customvalues>
+    <customvalue scriptid="val_gpv_ul_pending">
+      <isinactive>F</isinactive>
+      <value>Pendiente</value>
+    </customvalue>
+    <customvalue scriptid="val_gpv_ul_saved">
+      <isinactive>F</isinactive>
+      <value>Actualizada</value>
+    </customvalue>
+    <customvalue scriptid="val_gpv_ul_error">
+      <isinactive>F</isinactive>
+      <value>Error</value>
+    </customvalue>
+  </customvalues>
+</customlist>
