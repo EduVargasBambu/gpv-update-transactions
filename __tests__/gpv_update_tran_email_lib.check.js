@@ -5,7 +5,7 @@ global.define = (_, factory) => { tpl = factory(); };
 require('../src/FileCabinet/SuiteScripts/Libs/gpv_update_tran_email_lib.js');
 
 const ok = tpl.build({ id: 12, saved: 3, failed: [], link: 'https://x/y?a=1&b=2' });
-assert.match(ok.subject, /completada: 3/);
+assert.match(ok.subject, /terminada: 3/);
 assert.doesNotMatch(ok.body, /Transacciones con error/);
 assert.match(ok.body, /href="https:\/\/x\/y\?a=1&#38;b=2"/);
 

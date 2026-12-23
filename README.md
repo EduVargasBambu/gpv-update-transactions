@@ -20,7 +20,7 @@ Actualizar seleccionadas
 
 Map/Reduce
   map: abre y guarda cada transacción (load + save) ─► línea Actualizada o Error con el mensaje
-  summarize: cierra la solicitud (Completada / Completada con errores) ─► correo al solicitante
+  summarize: cierra la solicitud (Terminada / Terminada con errores) ─► correo al solicitante
 ```
 
 Reglas principales:
@@ -89,4 +89,3 @@ Notas para quien edite el código:
 
 - Probar una solicitud cercana a 500 transacciones y el caso de lanzar una solicitud con el MR ocupado.
 - Definir el menú del Suitelet (Cuentas a pagar, o Finanzas si se agregan tipos de CxC).
-- Documentación técnica y manual de usuario.

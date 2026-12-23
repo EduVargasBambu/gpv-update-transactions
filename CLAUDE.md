@@ -30,8 +30,11 @@ Antes de tocar código, lee:
 - Se creó este `CLAUDE.md`; commit y push de `docs/` y `CLAUDE.md`.
 - Prueba del lector (`doc-coauthoring`) sobre la documentación técnica y correcciones: glosario, nombre del plug-in (NSLM | PLUG-IN | RECLASIFICACION IVA), sección 5.1 Operación y soporte, prerrequisitos, causas de "no aparece", riesgo real del guardado y capturas faltantes.
 
+- Manual de usuario en `docs/manual-usuario.md` con prueba del lector (punto de vista de CxP); el usuario lo pasa a PDF.
+- El correo dice "Terminada" en lugar de "Completada", igual que la pantalla (falta Deploy).
+
 ## Siguiente paso
 
-1. Manual de usuario (pendiente en el README).
+1. Deploy Project para publicar el cambio del correo y volver a tomar la captura 06.
 2. Pruebas pendientes: solicitud cercana a 500 transacciones y lanzar con el MR ocupado.
 3. Definir el menú del Suitelet y confirmar que Deploy Project no quite el vínculo de menú.

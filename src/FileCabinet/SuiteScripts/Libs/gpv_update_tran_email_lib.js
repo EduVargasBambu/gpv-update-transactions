@@ -47,11 +47,11 @@ define([], () => {
     const total = saved + failed.length;
     const allOk = !failed.length;
     const badge = allOk
-      ? { text: 'Completada', color: C.ok, intro: 'Todas las transacciones se actualizaron correctamente.' }
-      : { text: 'Completada con errores', color: C.warn, intro: 'Algunas transacciones no se pudieron actualizar. Revisa el detalle abajo.' };
+      ? { text: 'Terminada', color: C.ok, intro: 'Todas las transacciones se actualizaron correctamente.' }
+      : { text: 'Terminada con errores', color: C.warn, intro: 'Algunas transacciones no se pudieron actualizar. Revisa el detalle abajo.' };
 
     const subject = allOk
-      ? `Solicitud #${id} completada: ${saved} transacciones actualizadas`
+      ? `Solicitud #${id} terminada: ${saved} transacciones actualizadas`
       : `Solicitud #${id} con errores: ${saved} actualizadas, ${failed.length} con error`;
 
     const body = `<!DOCTYPE html>
