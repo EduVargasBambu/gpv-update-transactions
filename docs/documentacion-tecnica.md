@@ -237,7 +237,7 @@ Para agregar tipos de CxC (facturas o pagos de cliente): sumarlos a `TRANSACTION
 
 ## 8. Pendientes y riesgos
 
-- **Riesgo aceptado (22 dic 2026):** el Suitelet ejecuta como Administrador con audiencia en todos los roles y subsidiaria elegible. Cualquier usuario puede abrir y guardar facturas y pagos a proveedor de cualquier subsidiaria (solo en periodos abiertos). No puede capturar datos, pero el guardado dispara el plug-in de impuestos, otros User Event y flujos de trabajo, que pueden recalcular impuestos o importes. Además, cualquier usuario puede ver en la búsqueda número, fecha, proveedor y monto de facturas y pagos de cualquier subsidiaria.
+- **Riesgo aceptado (22 dic 2026), definición de desarrollo:** se abrió a todos los roles para que cualquier usuario afectado pueda corregir sus transacciones sin pedírselo a TI. El Suitelet ejecuta como Administrador con audiencia en todos los roles y subsidiaria elegible. Cualquier usuario puede abrir y guardar facturas y pagos a proveedor de cualquier subsidiaria (solo en periodos abiertos). No puede capturar datos, pero el guardado dispara el plug-in de impuestos, otros User Event y flujos de trabajo, que pueden recalcular impuestos o importes. Además, cualquier usuario puede ver en la búsqueda número, fecha, proveedor y monto de facturas y pagos de cualquier subsidiaria.
 - **Sin probar:** una solicitud cercana a 500 transacciones (gobernanza del guardado con 500 líneas) y lanzar una solicitud con el MR ocupado ("No se pudo iniciar").
 - **Sin caso real con error:** el comportamiento con errores solo está probado con simulaciones y en la vista previa del correo.
 - El campo **Tipo de transacción** de la solicitud muestra la clave interna (`VendBill`) en el registro.

@@ -32,7 +32,6 @@ Antes de tocar código, lee:
 
 ## Siguiente paso
 
-1. Commit de las correcciones de la documentación técnica (segunda prueba del lector: síntoma con capturas 10 y 11, plug-in de líneas de GL personalizadas, sección 6.1).
-2. Manual de usuario (pendiente en el README).
-3. Pruebas pendientes: solicitud cercana a 500 transacciones y lanzar con el MR ocupado.
-4. Definir el menú del Suitelet y confirmar que Deploy Project no quite el vínculo de menú.
+1. Manual de usuario (pendiente en el README).
+2. Pruebas pendientes: solicitud cercana a 500 transacciones y lanzar con el MR ocupado.
+3. Definir el menú del Suitelet y confirmar que Deploy Project no quite el vínculo de menú.
