@@ -1,0 +1,37 @@
+# CLAUDE.md
+
+Proyecto SDF (Account Customization, SuiteScript 2.1) de Grupo Vallas: un Suitelet y un Map/Reduce que abren y guardan como Administrador facturas y pagos a proveedor para que corra el plug-in de impuestos.
+
+Antes de tocar código, lee:
+- `README.md`: qué resuelve, flujo, reglas, estructura, configuración y notas de NetSuite.
+- `docs/documentacion-tecnica.md`: objetos SDF, detalle por pantalla, decisiones, pendientes y riesgos.
+- `docs/superpowers/specs/2026-12-21-fase2-actualizar-transacciones-design.md`: diseño original.
+
+## Cómo trabajar aquí
+
+- Responde en español.
+- Pruebas: `node __tests__/gpv_update_tran_lib.check.js` y `node __tests__/gpv_update_tran_email_lib.check.js` (Node 22, sin dependencias).
+- Validate y Deploy se hacen con la extensión SuiteCloud de VS Code; `project.json` no se versiona.
+- No cambies scriptid de objetos ya desplegados.
+- Al terminar una sesión con avances, **actualiza la bitácora de abajo** (fecha, qué se hizo, qué sigue).
+
+## Bitácora
+
+### 2026-12-21
+- Diseño de la fase 2 (spec en `docs/superpowers/specs/`).
+
+### 2026-12-22
+- Implementada la fase 2 (commit `4bb4f2c`): Suitelet, Map/Reduce, registros, listas, librerías, correo y pruebas.
+- README completo; se decidió que el Suitelet quede abierto a todos los roles (riesgo aceptado).
+- Escrita `docs/documentacion-tecnica.md` con 10 capturas en `docs/capturas/`.
+
+### 2026-12-23
+- Se desactivó el plugin `claude-mem` (daba errores "hook failed" por falta de Bun).
+- Se creó este `CLAUDE.md`.
+
+## Siguiente paso
+
+1. Revisar `docs/documentacion-tecnica.md` y las capturas, y hacer commit y push de `docs/` y `CLAUDE.md`.
+2. Manual de usuario (pendiente en el README).
+3. Pruebas pendientes: solicitud cercana a 500 transacciones y lanzar con el MR ocupado.
+4. Definir el menú del Suitelet y confirmar que Deploy Project no quite el vínculo de menú.
