@@ -27,11 +27,12 @@ Antes de tocar código, lee:
 
 ### 2026-12-23
 - Se desactivó el plugin `claude-mem` (daba errores "hook failed" por falta de Bun).
-- Se creó este `CLAUDE.md`.
+- Se creó este `CLAUDE.md`; commit y push de `docs/` y `CLAUDE.md`.
+- Prueba del lector (`doc-coauthoring`) sobre la documentación técnica y correcciones: glosario, nombre del plug-in (NSLM | PLUG-IN | RECLASIFICACION IVA), sección 5.1 Operación y soporte, prerrequisitos, causas de "no aparece", riesgo real del guardado y capturas faltantes.
 
 ## Siguiente paso
 
-1. Revisar `docs/documentacion-tecnica.md` y las capturas, y hacer commit y push de `docs/` y `CLAUDE.md`.
+1. Commit de las correcciones de la documentación técnica (segunda prueba del lector: síntoma con capturas 10 y 11, plug-in de líneas de GL personalizadas, sección 6.1).
 2. Manual de usuario (pendiente en el README).
 3. Pruebas pendientes: solicitud cercana a 500 transacciones y lanzar con el MR ocupado.
 4. Definir el menú del Suitelet y confirmar que Deploy Project no quite el vínculo de menú.
